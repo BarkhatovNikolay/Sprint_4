@@ -17,7 +17,7 @@ public class MainPage {
     public static final By TOP_ORDER_BUTTON = By.xpath(".//button[contains(text(), 'Заказать')]");
     public static final By BOTTOM_ORDER_BUTTON = By.xpath("(.//button[contains(text(), 'Заказать')])[2]");
 
-    // Локаторы FAQ
+
     // Локаторы вопросов
     public static final String[] QUESTION_LOCATORS = {
             "accordion__heading-0",

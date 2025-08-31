@@ -18,7 +18,7 @@ public class Configuration {
 
     @Before
     public void installDriver() {
-        String browser = System.getProperty("browser", "chrome");
+        String browser = System.getProperty("browser", "chrome");//браузер меняется здесь
 
         if ("firefox".equals(browser)) {
             WebDriverManager.firefoxdriver().setup();

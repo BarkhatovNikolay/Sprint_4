@@ -25,7 +25,7 @@ private final String rentalPeriod;
 private final String colour;
 private final String comment;
 
-
+    //конструктор
     public OrderTest(boolean mainOrderButtons, String name, String surname, String address, String station, String phone, String date, String rentalPeriod, String colour, String comment) {
         this.mainOrderButtons = mainOrderButtons;
         this.name = name;

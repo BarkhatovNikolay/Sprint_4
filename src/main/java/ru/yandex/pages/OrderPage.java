@@ -13,7 +13,7 @@ public class OrderPage {
     public OrderPage(WebDriver driver) {
         this.driver = driver;
     }
-//Локаторы формы
+
     //Первая часть
 public static final By INPUT_NAME = By.xpath(".//input[@placeholder='* Имя']");
 public static final By INPUT_SURNAME = By.xpath(".//input[@placeholder='* Фамилия']");

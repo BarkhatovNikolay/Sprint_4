@@ -28,7 +28,7 @@ public class FaqTest extends Configuration {
         assertEquals("Текст ответа не соответствует", expectedAnswer, actualAnswer);
     }
 
-
+    //тест
  @Test
     public void testSectionQuestionsAndAnswers(){
      MainPage mainPage = new MainPage(driver);
